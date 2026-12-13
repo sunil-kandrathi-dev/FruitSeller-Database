@@ -1,6 +1,0 @@
-# Liquibase configuration example. Do not commit real credentials.
-changeLogFile=changelog/db.changelog-master.xml
-url=jdbc:sqlserver://localhost:1433;databaseName=FruitSeller;encrypt=true;trustServerCertificate=true
-username=YOUR_DATABASE_USERNAME
-password=YOUR_DATABASE_PASSWORD
-driver=com.microsoft.sqlserver.jdbc.SQLServerDriver
