@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <!--
+      SQL Server-specific data migration.
+      The SQL file is executed as one batch because it contains T-SQL TRY/CATCH
+      and cursor control flow. Review the FIFO assumptions before deployment.
+    -->
+    <changeSet id="001-create-sale-payments-and-fifo-migration"
+               author="sunil"
+               dbms="mssql"
+               runInTransaction="true">
+        <sqlFile path="../sql/001-create-sale-payments-and-fifo-migration.sql"
+                 relativeToChangelogFile="true"
+                 encoding="UTF-8"
+                 splitStatements="false"
+                 stripComments="false"/>
+    </changeSet>
+</databaseChangeLog>
